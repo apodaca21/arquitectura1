@@ -77,8 +77,8 @@ const LetraInteractiva = ({ letra, imagen }) => {
 };
 
 const HeroArquitectura = () => {
-  const palabra1 = "PROYECT".split("");
-  const palabra2 = "ARQ".split("");
+  const palabra1 = "Franco".split("");
+  const palabra2 = "Rentas".split("");
 
   return (
     <div>
